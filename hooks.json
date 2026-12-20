@@ -1,0 +1,49 @@
+{
+  "gemini-catgirl-pet-sync": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./pet/hook_event.sh session_start",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "./pet/hook_event.sh pre_invocation",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./pet/hook_event.sh pre_tool",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./pet/hook_event.sh post_tool",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./pet/hook_event.sh stop",
+        "timeout": 5
+      }
+    ]
+  }
+}

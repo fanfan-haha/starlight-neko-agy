@@ -1,0 +1,178 @@
+{
+  "idle": {
+    "fullSize": [
+      398,
+      471
+    ],
+    "catSize": [
+      335,
+      463
+    ],
+    "catOffset": [
+      4,
+      4
+    ],
+    "starSize": [
+      75,
+      77
+    ],
+    "starOffset": [
+      319,
+      126
+    ]
+  },
+  "laptop": {
+    "fullSize": [
+      388,
+      457
+    ],
+    "catSize": [
+      326,
+      449
+    ],
+    "catOffset": [
+      58,
+      4
+    ],
+    "starSize": [
+      74,
+      78
+    ],
+    "starOffset": [
+      4,
+      157
+    ]
+  },
+  "jump": {
+    "fullSize": [
+      409,
+      458
+    ],
+    "catSize": [
+      357,
+      450
+    ],
+    "catOffset": [
+      4,
+      4
+    ],
+    "starSize": [
+      76,
+      77
+    ],
+    "starOffset": [
+      329,
+      66
+    ]
+  },
+  "walk": {
+    "fullSize": [
+      380,
+      471
+    ],
+    "catSize": [
+      328,
+      463
+    ],
+    "catOffset": [
+      4,
+      4
+    ],
+    "starSize": [
+      76,
+      78
+    ],
+    "starOffset": [
+      300,
+      125
+    ]
+  },
+  "walk_0": {
+    "fullSize": [
+      400,
+      466
+    ],
+    "catSize": [
+      400,
+      466
+    ],
+    "catOffset": [
+      0,
+      0
+    ],
+    "starSize": [
+      76,
+      78
+    ],
+    "starOffset": [
+      300,
+      125
+    ]
+  },
+  "walk_1": {
+    "fullSize": [
+      400,
+      466
+    ],
+    "catSize": [
+      400,
+      466
+    ],
+    "catOffset": [
+      0,
+      0
+    ],
+    "starSize": [
+      76,
+      78
+    ],
+    "starOffset": [
+      300,
+      125
+    ]
+  },
+  "walk_2": {
+    "fullSize": [
+      400,
+      466
+    ],
+    "catSize": [
+      400,
+      466
+    ],
+    "catOffset": [
+      0,
+      0
+    ],
+    "starSize": [
+      76,
+      78
+    ],
+    "starOffset": [
+      300,
+      125
+    ]
+  },
+  "walk_3": {
+    "fullSize": [
+      400,
+      466
+    ],
+    "catSize": [
+      400,
+      466
+    ],
+    "catOffset": [
+      0,
+      0
+    ],
+    "starSize": [
+      76,
+      78
+    ],
+    "starOffset": [
+      300,
+      125
+    ]
+  }
+}

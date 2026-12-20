@@ -1,0 +1,16 @@
+# macOS & OS metadata
+.DS_Store
+Thumbs.db
+
+# Compiled native binary & runtime state (compiled locally on install / first hook)
+pet/GeminiCatgirlPet
+pet/runtime/
+*.dSYM/
+
+# Python / uv temporary artifacts
+__pycache__/
+*.py[cod]
+.venv/
+
+# Social media video export (kept locally for X/Twitter upload)
+docs/media/showcase_x_post.mp4

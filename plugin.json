@@ -1,0 +1,16 @@
+{
+  "name": "starlight-neko-agy",
+  "displayName": "Starlight Neko",
+  "description": "Paired dark & light watercolor themes (Christmas & Winter) with twinkling fairy lights, falling snow, and a 60fps native macOS heterochromia catgirl pet that patrols your composer box and grabs her laptop when agents run.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "fanfan-haha",
+    "url": "https://github.com/fanfan-haha"
+  },
+  "homepage": "https://github.com/fanfan-haha/starlight-neko-agy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fanfan-haha/starlight-neko-agy"
+  }
+}
